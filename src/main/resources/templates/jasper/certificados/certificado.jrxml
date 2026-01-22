@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Jaspersoft Studio version 6.20.6.final using JasperReports Library version 6.20.6-5c96b6aa8a39ac1dc6b6bea4b81168e16dd39231  -->
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="certificado" pageWidth="842" pageHeight="595" orientation="Landscape" columnWidth="802" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="4715a216-81c0-4230-9b9b-e7f158981a2a">
+	<parameter name="documentoRG" class="java.lang.String"/>
+	<parameter name="instituicao" class="java.lang.String"/>
+	<parameter name="nome" class="java.lang.String"/>
+	<parameter name="documentoCPF" class="java.lang.String"/>
+	<parameter name="dataTermino" class="java.lang.String"/>
+	<parameter name="dataInicio" class="java.lang.String"/>
+	<parameter name="curso" class="java.lang.String"/>
+	<parameter name="dataEmissao" class="java.lang.String"/>
+	<queryString>
+		<![CDATA[]]>
+	</queryString>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="80" splitType="Stretch">
+			<staticText>
+				<reportElement x="130" y="30" width="500" height="50" uuid="960b2724-6cc9-4d03-8ed1-f55a436b9eaf"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="29"/>
+				</textElement>
+				<text><![CDATA[CERTIFICADO
+]]></text>
+			</staticText>
+		</band>
+	</title>
+	<pageHeader>
+		<band height="35" splitType="Stretch">
+			<textField>
+				<reportElement x="130" y="4" width="500" height="30" uuid="213e5d9d-2737-4415-b31d-ce8d5b66fb29"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="19"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{instituicao}]]></textFieldExpression>
+			</textField>
+		</band>
+	</pageHeader>
+	<columnHeader>
+		<band height="63" splitType="Stretch">
+			<textField>
+				<reportElement x="80" y="33" width="600" height="30" uuid="8e05539d-ac43-4118-8a05-654d1a07d9fd"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="25"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{nome}]]></textFieldExpression>
+			</textField>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="247" splitType="Stretch">
+			<rectangle>
+				<reportElement x="80" y="10" width="600" height="1" uuid="aa8cfa04-9391-44e6-b95f-fdb65146033d"/>
+				<graphicElement>
+					<pen lineWidth="4.0" lineStyle="Solid"/>
+				</graphicElement>
+			</rectangle>
+			<textField>
+				<reportElement x="10" y="40" width="770" height="160" uuid="555d2351-df56-4f73-ab27-ccab9515d246"/>
+				<textElement textAlignment="Justified" verticalAlignment="Middle">
+					<font size="16"/>
+				</textElement>
+				<textFieldExpression><![CDATA["nacionalidade bresileira, portador(a) do RG nº" + $P{documentoRG} + " e do CPF nº " + $P{documentoCPF} + ", tendo em vista a conclusção do curso de " + $P{curso} + " realizado no período de  " + $P{dataInicio} + " a " + $P{dataTermino} +" outorgando-lhe o presente CERTIFICADO, para que se possa gozar de todos os direitos e prerrogativas legais."]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="190" y="217" width="390" height="30" uuid="bfff22d1-c383-4093-aa73-46b41d868962"/>
+				<textElement textAlignment="Center">
+					<font size="14"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{dataEmissao}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="45" splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="54" splitType="Stretch">
+			<rectangle>
+				<reportElement x="300" y="32" width="200" height="1" uuid="747dd3c8-d2fb-4544-867c-4947700e7391"/>
+			</rectangle>
+			<staticText>
+				<reportElement x="300" y="37" width="200" height="17" uuid="a8d4045b-7d8a-4e39-a92d-f510066059e7"/>
+				<textElement textAlignment="Center"/>
+				<text><![CDATA[Aluno(a)]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="-10" y="35" width="200" height="17" uuid="ed90a6cd-6471-4428-b258-4baeed88b26b"/>
+				<textElement textAlignment="Center"/>
+				<text><![CDATA[João Da Silva, Vice Diretor]]></text>
+			</staticText>
+			<rectangle>
+				<reportElement x="-10" y="33" width="200" height="1" uuid="77171d08-d66e-4082-b5d9-ca6b56eb0b28"/>
+			</rectangle>
+			<staticText>
+				<reportElement x="580" y="35" width="200" height="17" uuid="ad1d030b-aca0-4a1f-9a87-2602b2be364b"/>
+				<textElement textAlignment="Center"/>
+				<text><![CDATA[Maria de Jesus, Secretária Acadêmica]]></text>
+			</staticText>
+			<rectangle>
+				<reportElement x="580" y="33" width="200" height="1" uuid="336e15c4-3c41-4d8c-89c5-d2710c243416"/>
+				<graphicElement>
+					<pen lineWidth="1.0" lineStyle="Solid"/>
+				</graphicElement>
+			</rectangle>
+		</band>
+	</pageFooter>
+	<summary>
+		<band height="51" splitType="Stretch"/>
+	</summary>
+</jasperReport>

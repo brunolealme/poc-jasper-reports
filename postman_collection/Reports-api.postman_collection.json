@@ -1,0 +1,60 @@
+{
+	"info": {
+		"_postman_id": "5b9d0cc3-b488-4ca6-87f1-6817b922a543",
+		"name": "Reports-api",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "51608206",
+		"_collection_link": "https://brunolealme-3817245.postman.co/workspace/brunolealme's-Workspace~ec45a840-1399-4276-8e69-d7c610696c32/collection/51608206-5b9d0cc3-b488-4ca6-87f1-6817b922a543?action=share&source=collection_link&creator=51608206"
+	},
+	"item": [
+		{
+			"name": "reports-generate-cours-certificate",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"nome\": \"Jose Joao Da Silva Jesus\",\n    \"curso\": \"Direito\",\n    \"instituicao\": \"Universidade\",\n    \"documentoRG\": \"789456123120\",\n    \"documentoCPF\": \"74058963352\",\n    \"dataInicio\": \"2015-07-12\",\n    \"dataTermino\": \"2022-02-15\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "localhost:8080/reports/generate/course-certificate",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"reports",
+						"generate",
+						"course-certificate"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "reports-download",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "localhost:8080/reports/download/09087654435",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"reports",
+						"download",
+						"09087654435"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
